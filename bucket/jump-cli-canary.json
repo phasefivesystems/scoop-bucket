@@ -1,12 +1,12 @@
 {
-  "version": "10.18.37",
+  "version": "10.18.38",
   "description": "CLI tool and MCP server for Jump Desktop remote control",
   "homepage": "https://jumpdesktop.com",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://jumpdesktop.com/downloads/cli/jump-cli_10.18.37_windows_amd64.zip",
-      "hash": "5916f227a08305d17413a1d4114fa1ddcf48b5f3eb7a188679b9e0dfed4c0fdf"
+      "url": "https://jumpdesktop.com/downloads/cli/jump-cli_10.18.38_windows_amd64.zip",
+      "hash": "96ee10a69b71c3b61e6a0f90a41ac764f05a72c92e0ddda418ea38d4e8abc22a"
     }
   },
   "bin": "jump-cli.exe"
